@@ -20,6 +20,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -39,6 +40,7 @@ export type Database = {
           id: number
           received_at: string
         }
+        ComputedFields: never
         Insert: {
           detail?: Json | null
           event: string
@@ -60,6 +62,7 @@ export type Database = {
           phone_number: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           action?: string | null
           full_name?: string | null
@@ -95,6 +98,7 @@ export type Database = {
           text_body: string | null
           to_number: string | null
         }
+        ComputedFields: never
         Insert: {
           caption?: string | null
           direction?: string
@@ -154,6 +158,7 @@ export type Database = {
           to_number: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           delivered_at?: string | null
@@ -200,6 +205,7 @@ export type Database = {
           recipient_id: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string | null
           attempts?: number
@@ -231,18 +237,19 @@ export type Database = {
           event: string
           id: number
           next_retry_at: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at: string | null
           processing_error: string | null
           received_at: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           delivery_id: string
           event: string
           id?: never
           next_retry_at?: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at?: string | null
           processing_error?: string | null
           received_at?: string
@@ -253,7 +260,7 @@ export type Database = {
           event?: string
           id?: never
           next_retry_at?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           processed_at?: string | null
           processing_error?: string | null
           received_at?: string
