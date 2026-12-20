@@ -1,9 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import LandingPage from "@/components/LandingPage";
 
-// Aap ka Live Vercel Domain setup
-const SITE_URL = "https://source-to-project-bridge.vercel.app";
-const OG_IMAGE_URL = `${SITE_URL}/og-image.jpg`; // Ensure this image exists in your public folder
+const SITE_URL = "https://karachi-bussiness-growth.lovable.app";
+const OG_IMAGE_URL = `${SITE_URL}/og-image.jpg`;
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },

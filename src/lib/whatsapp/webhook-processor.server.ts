@@ -41,8 +41,8 @@ const PARKED_MS = 7 * 24 * 60 * 60 * 1000;
 const RECOVERY_LIMIT = 5;
 
 /** jsonb columns are typed as a strict JSON union; these values come from Meta. */
-function asJson(value: unknown): Json {
-  return value as Json;
+function asJson(value: unknown): NonNullable<Json> {
+  return (value ?? {}) as NonNullable<Json>;
 }
 
 function errorMessage(error: unknown): string {

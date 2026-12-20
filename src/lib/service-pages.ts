@@ -267,9 +267,13 @@ export function serviceHead(config: ServicePageConfig) {
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },
       { property: "og:url", content: url },
+      { property: "og:image", content: `${SITE_URL}/og-image.jpg` },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: config.metaTitle },
       { name: "twitter:description", content: config.metaDescription },
+      { name: "twitter:image", content: `${SITE_URL}/og-image.jpg` },
     ],
     links: [{ rel: "canonical", href: url }],
     scripts: [
