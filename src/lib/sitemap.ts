@@ -13,6 +13,16 @@ type RouteMatch =
   | { routeParams: Record<string, unknown>; foundRoute?: AnyRoute; parseError?: unknown }
   | [AnyRoute[], Record<string, unknown>, AnyRoute | undefined];
 
+export function assertSitemapRouteDecisions(routes: Iterable<{ id: string; decision: unknown }>): void {
+  for (const route of routes) {
+    if (route.decision !== true && route.decision !== false && route.decision !== "exclude-subtree") {
+      throw new Error(
+        `Route ${route.id} must set staticData.sitemap to true, false, or "exclude-subtree"`,
+      );
+    }
+  }
+}
+
 export function isSitemapRouteIncluded(route: AnyRoute | undefined): boolean {
   if (!route || route.isRoot || route.options.staticData?.sitemap !== true) return false;
   for (let ancestor = route.parentRoute; ancestor; ancestor = ancestor.parentRoute) {
@@ -23,7 +33,11 @@ export function isSitemapRouteIncluded(route: AnyRoute | undefined): boolean {
 
 export function sitemapStaticPaths(router: AnyRouter): string[] {
   const paths = new Set<string>();
-  for (const route of Object.values(router.routesById) as AnyRoute[]) {
+  const routes = Object.values(router.routesById) as AnyRoute[];
+  assertSitemapRouteDecisions(
+    routes.map((route) => ({ id: route.id, decision: route.options.staticData?.sitemap })),
+  );
+  for (const route of routes) {
     if (!isSitemapRouteIncluded(route) || /[$*]/.test(route.fullPath)) continue;
     const location = router.buildLocation({ to: route.fullPath });
     const path = sitemapPathForLocation(router, location, route.id);
