@@ -1,4 +1,4 @@
-const SITE_URL = "https://karachi-bussiness-growth.lovable.app";
+import { SITE_URL } from "@/lib/site";
 
 export type ServiceSlug = "/seo-services" | "/google-ads" | "/whatsapp-marketing";
 

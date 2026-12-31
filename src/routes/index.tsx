@@ -1,24 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import LandingPage from "@/components/LandingPage";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://karachi-bussiness-growth.lovable.app";
 const OG_IMAGE_URL = `${SITE_URL}/og-image.jpg`;
 
-export const Route = createFileRoute("/")({
-  staticData: { sitemap: true },
-  head: () => ({
+export function homePageHead() {
+  return {
     meta: [
       { title: "Karachi Business Growth — Ads, SEO & WhatsApp AI" },
       {
         name: "description",
         content:
           "Meta, TikTok & Google ads, Google Maps SEO, websites and WhatsApp AI funnels for Karachi businesses.",
-      },
-
-      // Google Search Console Verification Tag
-      {
-        name: "google-site-verification",
-        content: "D3oBkvWhZt4T-EAyDuBK9mS6lyf30gQKd8LlKB_NmY8",
       },
 
       // Open Graph Metadata (Facebook, WhatsApp, LinkedIn previews)
@@ -74,6 +67,11 @@ export const Route = createFileRoute("/")({
         }),
       },
     ],
-  }),
+  };
+}
+
+export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
+  head: homePageHead,
   component: LandingPage,
 });
