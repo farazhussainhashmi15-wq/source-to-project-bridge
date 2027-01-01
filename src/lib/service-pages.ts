@@ -1,6 +1,12 @@
 import { SITE_URL } from "@/lib/site";
 
-export type ServiceSlug = "/seo-services" | "/google-ads" | "/meta-ads" | "/whatsapp-marketing";
+export type ServiceSlug =
+  | "/seo-services"
+  | "/google-ads"
+  | "/meta-ads"
+  | "/tiktok-ads"
+  | "/seo-services"
+  | "/whatsapp-marketing";
 
 export interface ServicePageConfig {
   slug: ServiceSlug;
@@ -23,6 +29,95 @@ export interface ServicePageConfig {
 }
 
 export const servicePages: ServicePageConfig[] = [
+  {
+    slug: "/tiktok-ads",
+    navLabel: "TikTok Ads",
+    badge: "TikTok Campaigns • Short-Form Video",
+    h1Prefix: "TikTok Ads That",
+    h1Highlight: "Move Karachi Audiences",
+    intro:
+      "Reach the right people with TikTok campaigns built around strong short-form creative, local audience signals and measurable business goals. From video ads to creator-style content, turn attention into enquiries and sales without relying on viral luck.",
+    benefits: [
+      {
+        title: "TikTok campaigns built for your goal",
+        text: "Choose an objective that fits your business, from awareness and video views to website conversions or customer enquiries.",
+      },
+      {
+        title: "Creative that earns attention",
+        text: "Develop vertical video concepts with clear hooks, native-feeling storytelling and direct calls to action.",
+      },
+      {
+        title: "Reach customers in Karachi",
+        text: "Shape audience and location settings around the Karachi areas and customer segments most relevant to your offer.",
+      },
+      {
+        title: "Test creators and ad formats",
+        text: "Compare creator-style, product demonstration and offer-led videos to learn which messages attract qualified prospects.",
+      },
+      {
+        title: "Connect views to real enquiries",
+        text: "Use landing pages, lead forms or messaging paths with suitable tracking to understand how campaigns contribute to leads.",
+      },
+      {
+        title: "Improve with clear reporting",
+        text: "Review spend, reach, video engagement and cost per result, then use those insights to refine the next round of campaigns.",
+      },
+    ],
+    included: [
+      "TikTok Ads account and campaign planning",
+      "Audience and Karachi location strategy",
+      "Short-form video concepts and ad copy",
+      "Creator-style and product video testing",
+      "Campaign setup and placement optimization",
+      "Pixel and conversion tracking guidance",
+      "Landing page or enquiry-flow recommendations",
+      "Ongoing optimization and reporting",
+    ],
+    process: [
+      {
+        step: "Plan the Campaign",
+        text: "We align your product, audience, budget and objective, then map out a practical TikTok campaign for your Karachi business.",
+      },
+      {
+        step: "Create & Test Videos",
+        text: "We prepare vertical creative concepts and launch focused tests across audiences, hooks and calls to action.",
+      },
+      {
+        step: "Optimize for Results",
+        text: "We review campaign signals, improve the best-performing combinations and scale carefully as results become clear.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Do TikTok ads need to go viral to work?",
+        a: "No. Campaigns can reach targeted audiences through paid delivery without going viral. Strong creative and a clear offer help, while campaign performance is measured against your business goal.",
+      },
+      {
+        q: "Can TikTok ads target people in Karachi?",
+        a: "Campaign location settings can be used to focus delivery on relevant areas, subject to the targeting options available in your TikTok Ads account and market.",
+      },
+      {
+        q: "What kind of video works best for TikTok ads?",
+        a: "There is no single format that works for every business. We test concise hooks, product demonstrations, creator-style videos and clear offers to learn what resonates with your audience.",
+      },
+      {
+        q: "Can TikTok ads generate leads or WhatsApp enquiries?",
+        a: "Depending on available campaign objectives and account eligibility, ads can direct people to a website, lead form or messaging destination. We recommend the path that best fits your offer and tracking setup.",
+      },
+      {
+        q: "How do you measure campaign performance?",
+        a: "We track relevant signals such as spend, reach, video engagement, clicks and conversions where measurement is configured. Reporting focuses on the objective agreed for your campaign, not just views.",
+      },
+    ],
+    ctaTitle: "Get a Free TikTok Ads Plan",
+    ctaText:
+      "Share your business, audience and campaign goal on WhatsApp — we'll outline a TikTok ad strategy for Karachi.",
+    waMessage: "Hi! I'd like a free TikTok Ads plan for my business in Karachi.",
+    metaTitle: "TikTok Ads Agency Karachi | TikTok Campaign Management — Karachi Business Growth",
+    metaDescription:
+      "TikTok Ads management for Karachi businesses: short-form video campaigns, local audience targeting, creative testing and measurable lead-generation strategy.",
+    schemaName: "TikTok Ads Management",
+  },
   {
     slug: "/meta-ads",
     navLabel: "Meta Ads",
