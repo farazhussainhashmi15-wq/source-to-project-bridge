@@ -84,7 +84,7 @@ const services: { cat: string; icon: LucideIcon; title: string; tag: string; tex
   { cat: "ai", icon: Bot, title: "WhatsApp Catalog & AI Chat", tag: "AI Powered", text: "Product catalogs, AI auto-replies and WhatsApp Business API setup.", page: "/whatsapp-marketing" },
   { cat: "ai", icon: Video, title: "AI Video Generation", tag: "Next-Gen Video", text: "Urdu/English AI voiceovers and product video ads without expensive shoots." },
   { cat: "ai", icon: Mail, title: "Email Marketing & Signatures", tag: "Retention", text: "Automated flows, abandoned-cart recovery and clickable HTML signatures." },
-  { cat: "web", icon: Code, title: "Websites, Apps & E-Commerce", tag: "Custom Web", text: "Fast responsive sites, landing pages, Shopify and WooCommerce stores." },
+  { cat: "web", icon: Code, title: "Websites, Apps & E-Commerce", tag: "Custom Web", text: "Fast, mobile-first websites, custom apps and SEO-ready Shopify or WooCommerce stores.", page: "/web-development" },
   { cat: "web", icon: MapPin, title: "Google Map Optimization", tag: "Karachi Local SEO", text: "Rank #1 on Google Maps in Karachi for your target keywords.", page: "/seo-services" },
 ];
 
@@ -165,6 +165,7 @@ export default function LandingPage() {
             <Link to="/google-ads" className="hover:text-emerald-400 transition-colors">Google Ads</Link>
             <Link to="/meta-ads" className="hover:text-emerald-400 transition-colors">Meta Ads</Link>
             <Link to="/tiktok-ads" className="hover:text-emerald-400 transition-colors">TikTok Ads</Link>
+            <Link to="/web-development" className="hover:text-emerald-400 transition-colors">Web & Apps</Link>
             <Link to="/whatsapp-marketing" className="hover:text-emerald-400 transition-colors">WhatsApp</Link>
             <a href="#calculator" className="hover:text-emerald-400 transition-colors">Estimate Plan</a>
           </nav>
@@ -181,6 +182,7 @@ export default function LandingPage() {
             <Link to="/google-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Google Ads</Link>
             <Link to="/meta-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Meta Ads</Link>
             <Link to="/tiktok-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">TikTok Ads</Link>
+            <Link to="/web-development" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Web & Apps</Link>
             <Link to="/whatsapp-marketing" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">WhatsApp Marketing</Link>
             <a href="#calculator" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Estimate Plan</a>
           </div>
@@ -352,8 +354,9 @@ export default function LandingPage() {
             <li><Link to="/google-ads" className="hover:text-emerald-400">Google & YouTube Ads</Link></li>
             <li><Link to="/meta-ads" className="hover:text-emerald-400">Meta Ads — Facebook & Instagram</Link></li>
             <li><Link to="/tiktok-ads" className="hover:text-emerald-400">TikTok Ads Management</Link></li>
+            <li><Link to="/web-development" className="hover:text-emerald-400">Websites, Apps & E-Commerce</Link></li>
             <li><Link to="/whatsapp-marketing" className="hover:text-emerald-400">WhatsApp Marketing & AI</Link></li>
-            <li>Web, Apps & UI/UX</li></ul></div>
+          </ul></div>
           <div className="space-y-3"><h4 className="text-white font-bold">Instant WhatsApp Consultation</h4>
             <a href={wa("Hi! I'm reaching out from your website.")} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500 hover:text-slate-950 font-bold py-3 rounded-xl transition-colors"><MessageCircle size={16} />Chat on WhatsApp</a></div>
         </div>
