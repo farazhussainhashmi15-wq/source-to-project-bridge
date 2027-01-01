@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as GoogleAdsRouteImport } from './routes/google-ads'
+import { Route as MetaAdsRouteImport } from './routes/meta-ads'
 import { Route as SeoServicesRouteImport } from './routes/seo-services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WhatsappMarketingRouteImport } from './routes/whatsapp-marketing'
@@ -36,6 +37,11 @@ const AuthRoute = AuthRouteImport.update({
 const GoogleAdsRoute = GoogleAdsRouteImport.update({
   id: '/google-ads',
   path: '/google-ads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MetaAdsRoute = MetaAdsRouteImport.update({
+  id: '/meta-ads',
+  path: '/meta-ads',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SeoServicesRoute = SeoServicesRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/google-ads': typeof GoogleAdsRoute
+  '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
@@ -79,6 +86,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/google-ads': typeof GoogleAdsRoute
+  '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
@@ -91,6 +99,7 @@ export interface FileRoutesById {
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/auth': typeof AuthRoute
   '/google-ads': typeof GoogleAdsRoute
+  '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
@@ -103,6 +112,7 @@ export interface FileRouteTypes {
     | '/'
     | '/auth'
     | '/google-ads'
+    | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
     | '/whatsapp-marketing'
@@ -113,6 +123,7 @@ export interface FileRouteTypes {
     | '/'
     | '/auth'
     | '/google-ads'
+    | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
     | '/whatsapp-marketing'
@@ -124,6 +135,7 @@ export interface FileRouteTypes {
     | '/_authenticated'
     | '/auth'
     | '/google-ads'
+    | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
     | '/whatsapp-marketing'
@@ -136,6 +148,7 @@ export interface RootRouteChildren {
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   AuthRoute: typeof AuthRoute
   GoogleAdsRoute: typeof GoogleAdsRoute
+  MetaAdsRoute: typeof MetaAdsRoute
   SeoServicesRoute: typeof SeoServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WhatsappMarketingRoute: typeof WhatsappMarketingRoute
@@ -170,6 +183,13 @@ declare module '@tanstack/react-router' {
       path: '/google-ads'
       fullPath: '/google-ads'
       preLoaderRoute: typeof GoogleAdsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/meta-ads': {
+      id: '/meta-ads'
+      path: '/meta-ads'
+      fullPath: '/meta-ads'
+      preLoaderRoute: typeof MetaAdsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/seo-services': {
@@ -226,6 +246,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   AuthRoute: AuthRoute,
   GoogleAdsRoute: GoogleAdsRoute,
+  MetaAdsRoute: MetaAdsRoute,
   SeoServicesRoute: SeoServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   WhatsappMarketingRoute: WhatsappMarketingRoute,
