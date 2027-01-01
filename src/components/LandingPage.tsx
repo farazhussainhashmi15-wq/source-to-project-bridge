@@ -77,7 +77,7 @@ const stats = [
 
 const services: { cat: string; icon: LucideIcon; title: string; tag: string; text: string; page?: ServiceSlug }[] = [
   { cat: "ads", icon: Megaphone, title: "Meta Ads (Facebook & Instagram)", tag: "High ROI", text: "Laser-targeted campaigns, lookalike audiences and direct-to-WhatsApp objectives for Karachi.", page: "/meta-ads" },
-  { cat: "ads", icon: Smartphone, title: "TikTok Ads Management", tag: "Viral Growth", text: "Vertical video campaigns built for Pakistan's TikTok audience." },
+  { cat: "ads", icon: Smartphone, title: "TikTok Ads Management", tag: "Short-Form Video", text: "Karachi-focused TikTok campaigns with short-form creative and measurable objectives.", page: "/tiktok-ads" },
   { cat: "ads", icon: Search, title: "Google & YouTube Ads", tag: "Intent Sales", text: "Search, Performance Max and YouTube campaigns for buyers already searching.", page: "/google-ads" },
   { cat: "branding", icon: Palette, title: "Graphics, Cards & Company Profiles", tag: "Brand Identity", text: "Logos, brochures, visiting cards, NFC cards and corporate profiles." },
   { cat: "branding", icon: QrCode, title: "Dynamic QR Codes", tag: "Smart Tech", text: "Branded, trackable QR codes linking print to WhatsApp, menu or website." },
@@ -164,6 +164,7 @@ export default function LandingPage() {
             <Link to="/seo-services" className="hover:text-emerald-400 transition-colors">SEO</Link>
             <Link to="/google-ads" className="hover:text-emerald-400 transition-colors">Google Ads</Link>
             <Link to="/meta-ads" className="hover:text-emerald-400 transition-colors">Meta Ads</Link>
+            <Link to="/tiktok-ads" className="hover:text-emerald-400 transition-colors">TikTok Ads</Link>
             <Link to="/whatsapp-marketing" className="hover:text-emerald-400 transition-colors">WhatsApp</Link>
             <a href="#calculator" className="hover:text-emerald-400 transition-colors">Estimate Plan</a>
           </nav>
@@ -179,6 +180,7 @@ export default function LandingPage() {
             <Link to="/seo-services" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">SEO</Link>
             <Link to="/google-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Google Ads</Link>
             <Link to="/meta-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Meta Ads</Link>
+            <Link to="/tiktok-ads" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">TikTok Ads</Link>
             <Link to="/whatsapp-marketing" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">WhatsApp Marketing</Link>
             <a href="#calculator" onClick={() => setMenu(false)} className="block py-2 border-b border-slate-800">Estimate Plan</a>
           </div>
@@ -349,8 +351,9 @@ export default function LandingPage() {
             <li><Link to="/seo-services" className="hover:text-emerald-400">Local SEO & Google Maps</Link></li>
             <li><Link to="/google-ads" className="hover:text-emerald-400">Google & YouTube Ads</Link></li>
             <li><Link to="/meta-ads" className="hover:text-emerald-400">Meta Ads — Facebook & Instagram</Link></li>
+            <li><Link to="/tiktok-ads" className="hover:text-emerald-400">TikTok Ads Management</Link></li>
             <li><Link to="/whatsapp-marketing" className="hover:text-emerald-400">WhatsApp Marketing & AI</Link></li>
-            <li>TikTok Ads</li><li>Web, Apps & UI/UX</li></ul></div>
+            <li>Web, Apps & UI/UX</li></ul></div>
           <div className="space-y-3"><h4 className="text-white font-bold">Instant WhatsApp Consultation</h4>
             <a href={wa("Hi! I'm reaching out from your website.")} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500 hover:text-slate-950 font-bold py-3 rounded-xl transition-colors"><MessageCircle size={16} />Chat on WhatsApp</a></div>
         </div>

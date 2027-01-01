@@ -16,6 +16,7 @@ import { Route as GoogleAdsRouteImport } from './routes/google-ads'
 import { Route as MetaAdsRouteImport } from './routes/meta-ads'
 import { Route as SeoServicesRouteImport } from './routes/seo-services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TiktokAdsRouteImport } from './routes/tiktok-ads'
 import { Route as WhatsappMarketingRouteImport } from './routes/whatsapp-marketing'
 import { Route as AuthenticatedInboxRouteImport } from './routes/_authenticated/inbox'
 import { Route as ApiPublicWhatsappWebhookRouteImport } from './routes/api/public/whatsapp/webhook'
@@ -54,6 +55,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TiktokAdsRoute = TiktokAdsRouteImport.update({
+  id: '/tiktok-ads',
+  path: '/tiktok-ads',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WhatsappMarketingRoute = WhatsappMarketingRouteImport.update({
   id: '/whatsapp-marketing',
   path: '/whatsapp-marketing',
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/tiktok-ads': typeof TiktokAdsRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
   '/inbox': typeof AuthenticatedInboxRoute
   '/api/public/whatsapp/webhook': typeof ApiPublicWhatsappWebhookRoute
@@ -89,6 +96,7 @@ export interface FileRoutesByTo {
   '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/tiktok-ads': typeof TiktokAdsRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
   '/inbox': typeof AuthenticatedInboxRoute
   '/api/public/whatsapp/webhook': typeof ApiPublicWhatsappWebhookRoute
@@ -102,6 +110,7 @@ export interface FileRoutesById {
   '/meta-ads': typeof MetaAdsRoute
   '/seo-services': typeof SeoServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/tiktok-ads': typeof TiktokAdsRoute
   '/whatsapp-marketing': typeof WhatsappMarketingRoute
   '/_authenticated/inbox': typeof AuthenticatedInboxRoute
   '/api/public/whatsapp/webhook': typeof ApiPublicWhatsappWebhookRoute
@@ -115,6 +124,7 @@ export interface FileRouteTypes {
     | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
+    | '/tiktok-ads'
     | '/whatsapp-marketing'
     | '/inbox'
     | '/api/public/whatsapp/webhook'
@@ -126,6 +136,7 @@ export interface FileRouteTypes {
     | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
+    | '/tiktok-ads'
     | '/whatsapp-marketing'
     | '/inbox'
     | '/api/public/whatsapp/webhook'
@@ -138,6 +149,7 @@ export interface FileRouteTypes {
     | '/meta-ads'
     | '/seo-services'
     | '/sitemap.xml'
+    | '/tiktok-ads'
     | '/whatsapp-marketing'
     | '/_authenticated/inbox'
     | '/api/public/whatsapp/webhook'
@@ -151,6 +163,7 @@ export interface RootRouteChildren {
   MetaAdsRoute: typeof MetaAdsRoute
   SeoServicesRoute: typeof SeoServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  TiktokAdsRoute: typeof TiktokAdsRoute
   WhatsappMarketingRoute: typeof WhatsappMarketingRoute
   ApiPublicWhatsappWebhookRoute: typeof ApiPublicWhatsappWebhookRoute
 }
@@ -206,6 +219,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tiktok-ads': {
+      id: '/tiktok-ads'
+      path: '/tiktok-ads'
+      fullPath: '/tiktok-ads'
+      preLoaderRoute: typeof TiktokAdsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/whatsapp-marketing': {
       id: '/whatsapp-marketing'
       path: '/whatsapp-marketing'
@@ -249,6 +269,7 @@ const rootRouteChildren: RootRouteChildren = {
   MetaAdsRoute: MetaAdsRoute,
   SeoServicesRoute: SeoServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  TiktokAdsRoute: TiktokAdsRoute,
   WhatsappMarketingRoute: WhatsappMarketingRoute,
   ApiPublicWhatsappWebhookRoute: ApiPublicWhatsappWebhookRoute,
 }

@@ -14,6 +14,7 @@ describe("Karachi Business Growth sitemap", () => {
       "/google-ads",
       "/meta-ads",
       "/seo-services",
+      "/tiktok-ads",
       "/whatsapp-marketing",
     ]);
 
