@@ -1,1 +1,1 @@
-export const SITE_URL = "https://karachi-bussiness-growth.lovable.app";
+export const SITE_URL = "https://source-to-project-bridge.vercel.app";
