@@ -5,7 +5,7 @@ export type ServiceSlug =
   | "/google-ads"
   | "/meta-ads"
   | "/tiktok-ads"
-  | "/seo-services"
+  | "/web-development"
   | "/whatsapp-marketing";
 
 export interface ServicePageConfig {
@@ -29,6 +29,95 @@ export interface ServicePageConfig {
 }
 
 export const servicePages: ServicePageConfig[] = [
+  {
+    slug: "/web-development",
+    navLabel: "Web & E-Commerce",
+    badge: "Websites • Apps • Online Stores",
+    h1Prefix: "Websites That",
+    h1Highlight: "Grow Karachi Businesses",
+    intro:
+      "Fast, mobile-first websites, custom apps and online stores designed to turn visitors into customers. We combine clear user journeys, technical SEO foundations and locally relevant content to help Karachi businesses get discovered and grow online.",
+    benefits: [
+      {
+        title: "Built around your business goals",
+        text: "Plan the right experience for your business, whether you need a lead-generating website, a customer app or a complete online store.",
+      },
+      {
+        title: "Mobile-first and performance-focused",
+        text: "Responsive layouts and lean implementation help customers browse, enquire and buy smoothly across phones and desktop.",
+      },
+      {
+        title: "Search-ready technical foundations",
+        text: "Clean page structure, metadata, crawlable content and performance best practices give search engines a solid foundation to understand your site.",
+      },
+      {
+        title: "E-commerce that makes buying easier",
+        text: "Shopify and WooCommerce stores with intuitive product discovery, clear product details and a checkout experience built for your customers.",
+      },
+      {
+        title: "Local content and GEO relevance",
+        text: "Organize service, location and business information clearly so Karachi customers and search platforms can understand who you serve and where.",
+      },
+      {
+        title: "Connected leads and measurement",
+        text: "Add WhatsApp, forms and analytics to make it easier for customers to contact you and to understand what is working.",
+      },
+    ],
+    included: [
+      "Website and conversion strategy",
+      "Responsive business websites and landing pages",
+      "Custom web application planning and development",
+      "Shopify or WooCommerce store setup",
+      "Technical SEO and metadata foundations",
+      "Karachi-focused page and location structure",
+      "WhatsApp, forms and analytics integration",
+      "Launch checks and ongoing improvement recommendations",
+    ],
+    process: [
+      {
+        step: "Discover & Plan",
+        text: "We clarify your audience, content, features and goals, then map a practical website or app plan for your business.",
+      },
+      {
+        step: "Design & Build",
+        text: "We create responsive pages and key flows, prepare search-ready content structure and integrate the tools your team needs.",
+      },
+      {
+        step: "Launch & Improve",
+        text: "We check performance, forms, tracking and mobile usability before launch, then use real customer behavior to guide improvements.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you build an online store for my business?",
+        a: "Yes. We can plan and build Shopify or WooCommerce stores with product pages, payments and customer journeys suited to your business and operating needs.",
+      },
+      {
+        q: "Will my website work on mobile phones?",
+        a: "Yes. Responsive, mobile-first layouts are part of the build, with key actions such as calling, WhatsApp and product browsing designed to work smoothly on smaller screens.",
+      },
+      {
+        q: "Does a new website automatically rank on Google?",
+        a: "No website can guarantee rankings. We build with technical SEO foundations and clear content structure, while rankings depend on competition, content quality, authority and ongoing work.",
+      },
+      {
+        q: "Can you target customers in Karachi?",
+        a: "Yes. We can structure service pages and locally relevant content around the Karachi areas you serve, while ensuring location details are accurate and useful to customers.",
+      },
+      {
+        q: "Can the website send enquiries to WhatsApp?",
+        a: "Yes. We can add one-tap WhatsApp links alongside forms and calls, making it straightforward for visitors to contact your team from the site.",
+      },
+    ],
+    ctaTitle: "Plan Your Website or Online Store",
+    ctaText:
+      "Tell us what you want to build and who you need to reach — we'll recommend a website, app or e-commerce plan for your Karachi business.",
+    waMessage: "Hi! I'd like a website or e-commerce plan for my Karachi business.",
+    metaTitle: "Website Design & Development Karachi | E-Commerce & Apps — Karachi Business Growth",
+    metaDescription:
+      "Mobile-first website design, app development and Shopify or WooCommerce stores for Karachi businesses. SEO-ready, locally relevant and built to convert.",
+    schemaName: "Website, App & E-Commerce Development",
+  },
   {
     slug: "/tiktok-ads",
     navLabel: "TikTok Ads",
