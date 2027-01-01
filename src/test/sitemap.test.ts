@@ -9,7 +9,13 @@ describe("Karachi Business Growth sitemap", () => {
   it("includes the homepage and excludes private, sign-in and API URLs", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     const paths = sitemapStaticPaths(router);
-    expect(paths).toEqual(["/", "/google-ads", "/seo-services", "/whatsapp-marketing"]);
+    expect(paths).toEqual([
+      "/",
+      "/google-ads",
+      "/meta-ads",
+      "/seo-services",
+      "/whatsapp-marketing",
+    ]);
 
     const xml = sitemapXML(
       SITE_URL,

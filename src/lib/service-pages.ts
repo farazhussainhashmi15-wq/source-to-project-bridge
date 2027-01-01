@@ -1,6 +1,6 @@
 import { SITE_URL } from "@/lib/site";
 
-export type ServiceSlug = "/seo-services" | "/google-ads" | "/whatsapp-marketing";
+export type ServiceSlug = "/seo-services" | "/google-ads" | "/meta-ads" | "/whatsapp-marketing";
 
 export interface ServicePageConfig {
   slug: ServiceSlug;
@@ -23,6 +23,95 @@ export interface ServicePageConfig {
 }
 
 export const servicePages: ServicePageConfig[] = [
+  {
+    slug: "/meta-ads",
+    navLabel: "Meta Ads",
+    badge: "Facebook & Instagram Ads • Direct-to-WhatsApp",
+    h1Prefix: "Laser-Targeted Meta Ads",
+    h1Highlight: "Built for Karachi",
+    intro:
+      "Facebook and Instagram campaigns built around local intent, lookalike audiences and direct-to-WhatsApp objectives — professionally optimized for more qualified leads, sales and measurable growth.",
+    benefits: [
+      {
+        title: "Reach the right Karachi audiences",
+        text: "Target by location, interest, behaviour and purchase intent so your budget reaches people most likely to buy.",
+      },
+      {
+        title: "Lookalike audiences that scale",
+        text: "Build new customer audiences from your best buyers, enquiries and website visitors instead of starting from scratch.",
+      },
+      {
+        title: "Direct-to-WhatsApp conversions",
+        text: "Use Click-to-WhatsApp campaigns that open a conversation instantly and reduce the friction between your ad and a sale.",
+      },
+      {
+        title: "Creative and offer testing",
+        text: "Test hooks, formats, audiences and offers systematically to find the combinations that produce cheaper, stronger leads.",
+      },
+      {
+        title: "SEO and GEO-aligned campaigns",
+        text: "Connect paid social targeting with local SEO, geographic intent and high-quality landing pages for stronger discoverability.",
+      },
+      {
+        title: "Transparent performance reporting",
+        text: "Track spend, leads, conversations and cost per result in clear reports — no vanity metrics or hidden optimisation.",
+      },
+    ],
+    included: [
+      "Meta Business Manager and campaign setup",
+      "Facebook and Instagram ad strategy",
+      "Karachi geographic and audience targeting",
+      "Lookalike and custom audience setup",
+      "Click-to-WhatsApp campaign objectives",
+      "Creative, copy and offer recommendations",
+      "Pixel, conversion and lead tracking",
+      "Weekly optimization and performance reporting",
+    ],
+    process: [
+      {
+        step: "Audit & Growth Plan",
+        text: "We review your offer, customers, competitors and goals, then set a practical Karachi Meta Ads strategy.",
+      },
+      {
+        step: "Create & Launch",
+        text: "We prepare audiences, placements, creative directions, tracking and campaigns for Facebook and Instagram.",
+      },
+      {
+        step: "Optimize & Scale",
+        text: "We test and improve ads, audiences and offers while scaling only the campaigns that deliver profitable results.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can Meta Ads send customers directly to WhatsApp?",
+        a: "Yes. We can set up Click-to-WhatsApp campaigns that open a pre-written conversation in your WhatsApp Business account, making it easier for Karachi customers to enquire.",
+      },
+      {
+        q: "Do you run ads on both Facebook and Instagram?",
+        a: "Yes. Facebook and Instagram placements can be managed together through Meta Ads Manager, with each placement and format optimised for your audience and objective.",
+      },
+      {
+        q: "How do lookalike audiences work?",
+        a: "Lookalike audiences find new people with patterns similar to strong existing customers, leads or website visitors. This helps campaigns reach likely buyers instead of relying only on broad interests.",
+      },
+      {
+        q: "How soon can campaigns start generating leads?",
+        a: "Campaign setup can be completed quickly, but results vary with your offer, creative, targeting and budget. We monitor the learning phase and share honest expectations before scaling.",
+      },
+      {
+        q: "How do SEO and GEO help Meta Ads?",
+        a: "SEO improves organic discoverability while GEO and local campaign targeting help Meta Ads reach people in the Karachi areas that matter to your business. Combined with strong landing pages and conversion tracking, this creates a more complete growth system.",
+      },
+    ],
+    ctaTitle: "Get a Free Meta Ads Growth Plan",
+    ctaText:
+      "Tell us your business, offer and monthly budget on WhatsApp — we'll recommend a Facebook and Instagram strategy for Karachi.",
+    waMessage: "Hi! I'd like a free Meta Ads growth plan for Facebook and Instagram in Karachi.",
+    metaTitle: "Meta Ads Agency Karachi | Facebook & Instagram Ads — Karachi Business Growth",
+    metaDescription:
+      "Professional Meta Ads management for Karachi businesses: Facebook and Instagram campaigns, lookalike audiences, WhatsApp leads, SEO and GEO-focused growth.",
+    schemaName: "Meta Ads Management",
+  },
   {
     slug: "/seo-services",
     navLabel: "SEO",
